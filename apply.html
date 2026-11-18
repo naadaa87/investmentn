@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>검증 신청 | 투자N 부동산 매수 검증</title>
+<meta name="description" content="주소와 거래 조건만 있으면 검증을 시작할 수 있습니다. 물건 유형에 맞는 단계를 추천하고 먼저 확인할 자료를 보여 드립니다.">
+<meta name="theme-color" content="#182C41">
+<link rel="canonical" href="https://investmentn.pages.dev/apply.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="투자N 부동산 매수 검증">
+<meta property="og:title" content="검증 신청 | 투자N 부동산 매수 검증">
+<meta property="og:description" content="주소와 거래 조건만 있으면 검증을 시작할 수 있습니다. 물건 유형에 맞는 단계를 추천하고 먼저 확인할 자료를 보여 드립니다.">
+<meta property="og:url" content="https://investmentn.pages.dev/apply.html">
+<meta property="og:image" content="https://investmentn.pages.dev/assets/img/banner-contactprints.webp">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=20261118">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="투자N 부동산 매수 검증 홈">
+      <span class="logo">투자<em>N</em></span>
+      <span class="brand-sub">부동산 매수 검증</span>
+    </a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <a href="services.html">서비스</a>
+      <a href="process.html">검증 절차</a>
+      <a href="atlas.html">대상 확인</a>
+      <a href="timeline.html">내 검증</a>
+      <a href="about.html">원칙</a>
+      <div class="m-cta">
+        <a class="btn btn-ghost" href="report.html">보고서 샘플 <span class="arr">→</span></a>
+        <a class="btn btn-brass" href="apply.html">검증 신청 <span class="arr">→</span></a>
+      </div>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="report.html">보고서 샘플 <span class="arr">→</span></a>
+      <a class="btn btn-brass btn-sm" href="apply.html">검증 신청</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-banner dark" style="background-image:url('assets/img/banner-contactprints.webp')">
+  <div class="wrap">
+    <div class="copy">
+      <p class="eyebrow light">검증 신청</p>
+      <h1 class="h-page">주소와 거래 조건이면<br>시작할 수 있습니다.</h1>
+      <p class="lead">가진 서류가 있다면 표시해 주세요. 담당 분석가가 무엇이 더 필요한지 알려 드립니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" id="form">
+  <div class="wrap">
+    <p class="pilot"><b>시범 운영 안내</b> · 지금은 접수 화면을 미리 보여 드리는 단계입니다. 입력한 내용은 이 브라우저에만 저장되고 어디로도 전송되지 않습니다. 정식 접수를 시작하면 이 화면에서 바로 신청할 수 있습니다.</p>
+    <div class="apply">
+      <div>
+        <form class="form-card" id="apply-form" novalidate>
+          <fieldset class="fs">
+            <legend><span class="no">1</span>검증할 물건</legend>
+            <p class="help">주소는 동·호수까지 적어 주세요. 같은 건물 안에서도 어느 호실인지가 중요합니다.</p>
+            <div class="f">
+              <label for="f-addr">주소</label>
+              <input type="text" id="f-addr" name="addr" placeholder="예: 서울시 ○○구 ○○로 00, 1층 101호" autocomplete="street-address" required>
+              <span class="err">주소를 동·호수까지 입력해 주세요.</span>
+            </div>
+            <div class="row">
+              <div class="f">
+                <label for="f-type">물건 유형</label>
+                <select id="f-type" name="type" required>
+                  <option value="apt">아파트</option>
+                  <option value="villa">다세대·연립(빌라)</option>
+                  <option value="officetel">오피스텔</option>
+                  <option value="house">단독·다가구</option>
+                  <option value="shop">상가·근린 점포</option>
+                  <option value="building">건물 전체(꼬마빌딩)</option>
+                  <option value="auction">경매 물건</option>
+                </select>
+                <span class="err">물건 유형을 골라 주세요.</span>
+              </div>
+              <div class="f">
+                <label for="f-date" id="f-date-label">계약 예정일 <span class="opt">선택</span></label>
+                <input type="date" id="f-date" name="date">
+              </div>
+            </div>
+            <div class="row">
+              <div class="f">
+                <label for="f-price" id="f-price-label">제시 가격 <span class="opt">선택</span></label>
+                <input type="text" id="f-price" name="price" placeholder="예: 6억 2천만 원" inputmode="text">
+              </div>
+              <div class="f">
+                <label for="f-heard">매도자·중개사에게 들은 설명 <span class="opt">선택</span></label>
+                <input type="text" id="f-heard" name="heard" placeholder="예: 선임대 3년 확보, 후면 출입구 단독 사용">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fs">
+            <legend><span class="no">2</span>검증 단계</legend>
+            <p class="help">물건 유형을 고르면 알맞은 단계를 표시해 드립니다. 상담 후에 바꿀 수 있습니다.</p>
+            <div class="options">
+              <label class="opt-card"><input type="radio" name="plan" value="L0" data-label="L0 자동 검증"><span class="box"><b>L0 자동 검증 <em>바로</em></b><span>공적 장부 자동 수집과 위험 신호 표시</span></span><span class="rec">추천</span></label>
+              <label class="opt-card"><input type="radio" name="plan" value="L1" data-label="L1 표준 검증" checked><span class="box"><b>L1 표준 검증 <em>2~3영업일</em></b><span>분석가 전 항목 검토, 법무사 권리 확인</span></span><span class="rec">추천</span></label>
+              <label class="opt-card"><input type="radio" name="plan" value="L2" data-label="L2 현장 검증"><span class="box"><b>L2 현장 검증 <em>5영업일</em></b><span>현장 점검, 계약서 검토, 잔금 전 재확인</span></span><span class="rec">추천</span></label>
+              <label class="opt-card"><input type="radio" name="plan" value="L3" data-label="L3 수익형·경매 실사"><span class="box"><b>L3 수익형·경매 실사 <em>5~7영업일</em></b><span>임대차·운영 또는 인수 권리·명도까지</span></span><span class="rec">추천</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="fs">
+            <legend><span class="no">3</span>가지고 있는 서류</legend>
+            <p class="help">없어도 괜찮습니다. 있는 것만 표시해 주세요.</p>
+            <div class="checks-in">
+              <label class="cb"><input type="checkbox" name="docs" value="등기사항증명서">등기사항증명서</label>
+              <label class="cb"><input type="checkbox" name="docs" value="계약서 초안">계약서 초안</label>
+              <label class="cb"><input type="checkbox" name="docs" value="확인설명서">중개대상물 확인·설명서</label>
+              <label class="cb"><input type="checkbox" name="docs" value="임대차계약서">임대차계약서</label>
+              <label class="cb"><input type="checkbox" name="docs" value="도면">도면</label>
+              <label class="cb"><input type="checkbox" name="docs" value="매각물건명세서">매각물건명세서(경매)</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="fs">
+            <legend><span class="no">4</span>연락처</legend>
+            <div class="row">
+              <div class="f">
+                <label for="f-name">이름</label>
+                <input type="text" id="f-name" name="name" autocomplete="name" required>
+                <span class="err">이름을 입력해 주세요.</span>
+              </div>
+              <div class="f">
+                <label for="f-phone">휴대폰</label>
+                <input type="tel" id="f-phone" name="phone" placeholder="010-0000-0000" autocomplete="tel" inputmode="numeric" required>
+                <span class="err">휴대폰 번호를 확인해 주세요.</span>
+              </div>
+            </div>
+            <div class="f">
+              <label for="f-memo">요청 사항 <span class="opt">선택</span></label>
+              <textarea id="f-memo" name="memo" placeholder="특히 걱정되는 점이나 계약 일정을 적어 주세요."></textarea>
+            </div>
+            <div class="agree">
+              <label class="cb"><input type="checkbox" id="f-agree1">검증 진행과 연락을 위해 이름·연락처·물건 정보를 수집하고 이용하는 데 동의합니다.</label>
+              <label class="cb"><input type="checkbox" id="f-agree2">이 서비스가 거래 알선, 감정평가, 법률 자문, 투자 권유가 아니라는 점을 확인했습니다.</label>
+              <span class="small" id="agree-err" style="color:var(--risk)" hidden>두 항목에 모두 동의해 주세요.</span>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button class="btn btn-ink" type="submit">신청하기 <span class="arr">→</span></button>
+            <span class="small">신청 후 영업일 기준 하루 안에 담당 분석가가 연락드립니다.</span>
+          </div>
+        </form>
+
+        <div class="done" id="done" hidden tabindex="-1">
+          <p class="eyebrow">접수 완료</p>
+          <p class="muted" style="margin:0">접수 번호</p>
+          <p class="no" id="done-no">TN-000000-0000</p>
+          <p id="done-summary" style="color:var(--ink);font-weight:600"></p>
+          <ol>
+            <li>담당 분석가가 배정되면 연락드립니다.</li>
+            <li>공적 장부를 먼저 모으고, 부족한 서류를 안내합니다.</li>
+            <li>예정일에 보고서를 발행하고 설명 일정을 잡습니다.</li>
+          </ol>
+          <p class="muted small" id="done-store"></p>
+          <div class="form-actions">
+            <a class="btn btn-ink" href="timeline.html">내 검증 보기 <span class="arr">→</span></a>
+            <a class="btn btn-line" href="report.html">보고서 샘플 <span class="arr">→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="side-card">
+          <h3>먼저 확인하는 자료</h3>
+          <p>물건 유형에 따라 시스템이 먼저 모으는 자료입니다.</p>
+          <div class="addr-echo" id="addr-echo" aria-live="polite">주소를 입력하면 여기에 표시됩니다</div>
+          <ul id="src-list"></ul>
+        </div>
+        <div class="side-card">
+          <h3>신청 전에</h3>
+          <p>보수는 거래 성사와 상관없이 같습니다. 시범 운영 기간의 가격은 물건과 단계를 확인한 뒤 개별로 안내합니다.</p>
+          <a class="link-arrow" href="faq.html">자주 묻는 질문</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <span class="logo">투자<em>N</em></span>
+        <p>매수자를 위한 독립 검증.<br>계약 전에 확인한 사실과 더 물어야 할 내용을 근거와 함께 보고서에 담습니다.</p>
+      </div>
+      <div class="ft-col">
+        <h4>서비스</h4>
+        <a href="services.html">서비스 안내</a>
+        <a href="process.html">검증 절차</a>
+        <a href="report.html">보고서 샘플</a>
+        <a href="apply.html">검증 신청</a>
+      </div>
+      <div class="ft-col">
+        <h4>둘러보기</h4>
+        <a href="atlas.html">대상 확인</a>
+        <a href="timeline.html">내 검증</a>
+        <a href="about.html">원칙</a>
+        <a href="faq.html">자주 묻는 질문</a>
+      </div>
+      <div class="ft-col">
+        <h4>함께하기</h4>
+        <a href="partners.html">중개사·기관 제휴</a>
+        <a href="apply.html?type=building&amp;plan=L3">상가·건물 실사 문의</a>
+        <a href="apply.html?type=auction&amp;plan=L3">경매 물건 검토 문의</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>투자N 매수 검증은 거래 알선(중개), 감정평가, 법률 자문, 투자 권유가 아닙니다. 자격이 필요한 의견은 제휴 전문가가 자기 이름으로 냅니다.</p>
+      <p>화면에 나오는 건물·자료·날짜는 서비스를 설명하기 위한 예시입니다. 현재 시범 운영 준비 중입니다.</p>
+      <p>© <span data-year>2026</span> 투자N</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=20261118" defer></script>
+</body>
+</html>

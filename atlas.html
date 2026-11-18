@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대상 확인 | 투자N 부동산 매수 검증</title>
+<meta name="description" content="주소 아틀라스에서 검증할 건물과 층을 짚고, 같은 건물의 현장 기록으로 이동합니다.">
+<meta name="theme-color" content="#182C41">
+<link rel="canonical" href="https://investmentn.pages.dev/atlas.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="투자N 부동산 매수 검증">
+<meta property="og:title" content="대상 확인 | 투자N 부동산 매수 검증">
+<meta property="og:description" content="주소 아틀라스에서 검증할 건물과 층을 짚고, 같은 건물의 현장 기록으로 이동합니다.">
+<meta property="og:url" content="https://investmentn.pages.dev/atlas.html">
+<meta property="og:image" content="https://investmentn.pages.dev/assets/img/atlas-neighborhood.webp">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=20261118">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="투자N 부동산 매수 검증 홈">
+      <span class="logo">투자<em>N</em></span>
+      <span class="brand-sub">부동산 매수 검증</span>
+    </a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <a href="services.html">서비스</a>
+      <a href="process.html">검증 절차</a>
+      <a href="atlas.html" aria-current="page">대상 확인</a>
+      <a href="timeline.html">내 검증</a>
+      <a href="about.html">원칙</a>
+      <div class="m-cta">
+        <a class="btn btn-ghost" href="report.html">보고서 샘플 <span class="arr">→</span></a>
+        <a class="btn btn-brass" href="apply.html">검증 신청 <span class="arr">→</span></a>
+      </div>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="report.html">보고서 샘플 <span class="arr">→</span></a>
+      <a class="btn btn-brass btn-sm" href="apply.html">검증 신청</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">대상 확인</p>
+    <h1 class="h-page">검증할 건물과 층을 확인합니다.</h1>
+    <p class="lead">주소 아틀라스에서 대상을 짚고, 같은 건물의 현장 기록으로 이동합니다. 같은 지번 안에서도 어느 동, 어느 호실을 보는지가 맞아야 이후 자료가 어긋나지 않습니다.</p>
+  </div>
+</section>
+
+<section class="sec-tight" style="padding-top:0">
+  <div class="wrap">
+    <div class="picker" role="tablist" aria-label="예시 검증 대상">
+      <button type="button" role="tab" data-atlas="shop-1f" aria-selected="true">근린상가 1층</button>
+      <button type="button" role="tab" data-atlas="alley" aria-selected="false">골목 안쪽 점포</button>
+      <button type="button" role="tab" data-atlas="bay" aria-selected="false">세 점포 중 한 칸</button>
+      <button type="button" role="tab" data-atlas="piloti" aria-selected="false">다세대주택</button>
+      <button type="button" role="tab" data-atlas="officetel" aria-selected="false">오피스텔</button>
+      <button type="button" role="tab" data-atlas="auction" aria-selected="false">경매 주거동</button>
+    </div>
+    <div class="atlas">
+      <div class="atlas-stage">
+        <img id="atlas-img" src="assets/img/atlas-neighborhood.webp" alt="주변 건물 가운데 검토 대상 상가 건물 한 동을 네이비로 표시한 위치 일러스트" width="1536" height="1024" fetchpriority="high">
+        <div class="atlas-cap"><span class="key">선택한 건물</span><span>예시 위치도</span></div>
+      </div>
+      <div class="atlas-panel" aria-live="polite">
+        <p class="eyebrow"><span>검증 대상 · <span id="atlas-kind">상가</span> 예시</span></p>
+        <h2 class="h-page" id="atlas-title">상가 · 지상 1층</h2>
+        <p class="sub" id="atlas-sub">근린상가의 1층 점포</p>
+        <table class="kv">
+          <tr><th>대상 층</th><td id="atlas-floor">지상 1층</td></tr>
+          <tr><th>검토 지점</th><td id="atlas-point">후면 출입구</td></tr>
+          <tr><th>대조 자료</th><td id="atlas-docs">제출 도면 · 현장 사진</td></tr>
+          <tr><th>검토 기준일</th><td id="atlas-date">2026.11.16</td></tr>
+        </table>
+        <p class="muted" id="atlas-note" style="font-size:15px">모퉁이 건물의 1층 점포입니다.</p>
+        <a class="btn btn-ink" id="atlas-go" href="timeline.html#d1114"><span>11.14 현장 기록 보기</span> <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" aria-labelledby="src-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">주소를 넣으면</p>
+        <h2 class="h-sec" id="src-h">이 자료부터 모읍니다.</h2>
+      </div>
+      <p class="lead">공공 데이터로 조회할 수 있는 자료는 시스템이 먼저 모으고, 조회 시점을 함께 기록합니다. 등기사항증명서처럼 자동으로 받기 어려운 자료는 고객이 발급한 파일을 받거나 제휴 법무사를 통해 열람합니다.</p>
+    </div>
+    <div class="sources">
+      <div class="source"><b>건축물대장</b><span>면적·층·용도·위반건축물 표기</span></div>
+      <div class="source"><b>토지이용계획</b><span>용도지역·지구·구역, 행위 제한</span></div>
+      <div class="source"><b>실거래가</b><span>같은 단지·유사 면적 최근 1년 사례</span></div>
+      <div class="source"><b>공시가격</b><span>공동주택·개별주택·개별공시지가</span></div>
+      <div class="source"><b>등기사항증명서</b><span>고객 발급 업로드 또는 법무사 열람</span></div>
+      <div class="source"><b>건축 인허가</b><span>증축·용도변경 이력</span></div>
+      <div class="source"><b>상권·임대 사례</b><span>상가·건물 실사의 비교 자료</span></div>
+      <div class="source"><b>경매 기록</b><span>매각물건명세서·현황조사서</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<script>
+window.ATLAS_DATA = {
+  "shop-1f": {kind:"상가", title:"상가 · 지상 1층", sub:"근린상가의 1층 점포", floor:"지상 1층", point:"후면 출입구", docs:"제출 도면 · 현장 사진", date:"2026.11.16",
+    img:"assets/img/atlas-neighborhood.webp", alt:"주변 건물 가운데 검토 대상 상가 건물 한 동을 네이비로, 1층 점포를 브라스 선으로 표시한 위치 일러스트",
+    note:"모퉁이 건물의 1층 점포입니다. 후면 출입구를 이 점포만 쓰는지가 이번 검증의 쟁점이었습니다.", href:"timeline.html#d1114", cta:"11.14 현장 기록 보기"},
+  "alley": {kind:"상가", title:"골목 안쪽 · 단층 점포", sub:"큰길에서 한 번 꺾어 들어가는 단독 점포", floor:"지상 1층(단층)", point:"진입 골목 폭 · 간판 노출", docs:"건축물대장 · 지적도", date:"예시",
+    img:"assets/img/atlas-alley-route.webp", alt:"좁은 골목 안쪽에 있는 작은 검증 대상 건물과 주변 블록을 그린 동네 위치도", square:true,
+    note:"골목 안쪽 점포는 도로 접면과 진입 폭이 업종과 임대료를 좌우합니다. 지적도와 현장을 함께 봅니다.", href:"services.html#commercial", cta:"상가·건물 실사 보기"},
+  "bay": {kind:"상가", title:"세 점포 중 가운데 한 칸", sub:"같은 건물 1층에 나란히 있는 점포", floor:"지상 1층 102호", point:"호실 경계 · 전용 출입구", docs:"집합건축물대장 · 도면", date:"예시",
+    img:"assets/img/atlas-shopfront-bay.webp", alt:"나란한 세 점포 가운데 검토할 점포 한 칸만 네이비로 표시한 건물 일러스트", square:true,
+    note:"나란히 붙은 점포는 대장상 호실 경계와 실제 칸막이가 다른 경우가 있습니다. 어느 칸을 사는지부터 맞춥니다.", href:"report.html", cta:"보고서 샘플 보기"},
+  "piloti": {kind:"주택", title:"필로티 다세대주택", sub:"1층이 주차장인 4층 다세대", floor:"3층 301호", point:"위반건축물 · 주차 대수", docs:"건축물대장 · 등기사항증명서", date:"예시",
+    img:"assets/img/atlas-piloti.webp", alt:"필로티 주차장과 별도 보행 출입구가 보이는 다세대주택 일러스트", square:true,
+    note:"다세대주택은 위반건축물 표기와 대지권, 선순위 임차인을 함께 봐야 합니다.", href:"services.html#residential", cta:"주택 검증 보기"},
+  "officetel": {kind:"주택", title:"도심 오피스텔", sub:"업무시설로 지어진 고층 오피스텔", floor:"9층 905호", point:"건축물 용도 · 관리비", docs:"건축물대장 · 관리규약", date:"예시",
+    img:"assets/img/atlas-officetel.webp", alt:"층마다 같은 창이 이어진 오피스텔과 도로 쪽 출입구 일러스트", square:true,
+    note:"오피스텔은 대장상 용도가 업무시설인지 주거용인지에 따라 세금과 대출 조건이 달라집니다.", href:"services.html#residential", cta:"주택 검증 보기"},
+  "auction": {kind:"경매", title:"경매 물건 · 두 동 중 앞 동", sub:"비슷하게 생긴 주거동 두 개가 붙어 있는 단지", floor:"앞 동 5층", point:"동 위치 · 점유자", docs:"매각물건명세서 · 현황조사서", date:"예시",
+    img:"assets/img/atlas-auction-building.webp", alt:"형태가 비슷한 두 주거동 가운데 검토할 한 동과 출입 동선을 강조한 일러스트", square:true,
+    note:"경매 사진 속 건물이 실제 그 동인지 현장에서 대조합니다. 내부에 들어갈 수 없으면 수리비는 범위로 적습니다.", href:"services.html#auction", cta:"경매 물건 검토 보기"}
+};
+</script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <span class="logo">투자<em>N</em></span>
+        <p>매수자를 위한 독립 검증.<br>계약 전에 확인한 사실과 더 물어야 할 내용을 근거와 함께 보고서에 담습니다.</p>
+      </div>
+      <div class="ft-col">
+        <h4>서비스</h4>
+        <a href="services.html">서비스 안내</a>
+        <a href="process.html">검증 절차</a>
+        <a href="report.html">보고서 샘플</a>
+        <a href="apply.html">검증 신청</a>
+      </div>
+      <div class="ft-col">
+        <h4>둘러보기</h4>
+        <a href="atlas.html">대상 확인</a>
+        <a href="timeline.html">내 검증</a>
+        <a href="about.html">원칙</a>
+        <a href="faq.html">자주 묻는 질문</a>
+      </div>
+      <div class="ft-col">
+        <h4>함께하기</h4>
+        <a href="partners.html">중개사·기관 제휴</a>
+        <a href="apply.html?type=building&amp;plan=L3">상가·건물 실사 문의</a>
+        <a href="apply.html?type=auction&amp;plan=L3">경매 물건 검토 문의</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>투자N 매수 검증은 거래 알선(중개), 감정평가, 법률 자문, 투자 권유가 아닙니다. 자격이 필요한 의견은 제휴 전문가가 자기 이름으로 냅니다.</p>
+      <p>화면에 나오는 건물·자료·날짜는 서비스를 설명하기 위한 예시입니다. 현재 시범 운영 준비 중입니다.</p>
+      <p>© <span data-year>2026</span> 투자N</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=20261118" defer></script>
+</body>
+</html>
